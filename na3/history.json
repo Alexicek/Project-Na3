@@ -1,5 +1,21 @@
 [
   {
+    "end_time": "2026-12-16T22:19:56Z",
+    "date": "2026.12.16",
+    "white": "chessicek",
+    "white_rating": 1396,
+    "black": "smartwind",
+    "black_rating": 1424,
+    "result": "0-1",
+    "user_colour": "White",
+    "user_result": "Loss",
+    "time_class": "bullet",
+    "time_control": "120+1",
+    "rated": true,
+    "opening": "Sicilian Defense Kronberger Variation 2...Nc6",
+    "url": "https://www.chess.com/game/live/189873965686"
+  },
+  {
     "end_time": "2026-12-15T12:51:51Z",
     "date": "2026.12.15",
     "white": "chessicek",
