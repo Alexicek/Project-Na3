@@ -1,5 +1,37 @@
 [
   {
+    "end_time": "2026-12-24T17:57:40Z",
+    "date": "2026.12.24",
+    "white": "chessicek",
+    "white_rating": 1536,
+    "black": "Kyzi2",
+    "black_rating": 1504,
+    "result": "1-0",
+    "user_colour": "White",
+    "user_result": "Win",
+    "time_class": "bullet",
+    "time_control": "120+1",
+    "rated": true,
+    "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
+    "url": "https://www.chess.com/game/live/190683065930"
+  },
+  {
+    "end_time": "2026-12-24T15:54:45Z",
+    "date": "2026.12.24",
+    "white": "chessicek",
+    "white_rating": 1513,
+    "black": "mick240483",
+    "black_rating": 1523,
+    "result": "1-0",
+    "user_colour": "White",
+    "user_result": "Win",
+    "time_class": "bullet",
+    "time_control": "120+1",
+    "rated": true,
+    "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
+    "url": "https://www.chess.com/game/live/190671006296"
+  },
+  {
     "end_time": "2026-12-24T13:42:10Z",
     "date": "2026.12.24",
     "white": "chessicek",
@@ -1566,21 +1598,5 @@
     "rated": true,
     "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
     "url": "https://www.chess.com/game/live/171456720054"
-  },
-  {
-    "end_time": "2026-07-11T08:39:06Z",
-    "date": "2026.07.11",
-    "white": "chessicek",
-    "white_rating": 1648,
-    "black": "tammam3889",
-    "black_rating": 1569,
-    "result": "0-1",
-    "user_colour": "White",
-    "user_result": "Loss",
-    "time_class": "blitz",
-    "time_control": "180+2",
-    "rated": true,
-    "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
-    "url": "https://www.chess.com/game/live/171415794432"
   }
 ]
