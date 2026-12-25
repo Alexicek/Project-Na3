@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "username": "Chessicek",
-  "last_updated": "2026-12-24T21:16:48.193435Z",
+  "last_updated": "2026-12-25T01:22:38.611928Z",
   "latest_game": {
-    "end_time": "2026-12-24T17:57:40Z",
+    "end_time": "2026-12-24T21:47:02Z",
     "date": "2026.12.24",
     "white": "chessicek",
     "white_rating": 1536,
-    "black": "Kyzi2",
-    "black_rating": 1504,
+    "black": "Thomas03061965",
+    "black_rating": 1533,
     "result": "1-0",
     "user_colour": "White",
     "user_result": "Win",
     "time_class": "bullet",
     "time_control": "120+1",
     "rated": true,
-    "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
-    "url": "https://www.chess.com/game/live/190683065930",
+    "opening": "Scandinavian Defense Closed 2...d4 3.Nce2",
+    "url": "https://www.chess.com/game/live/190703019002",
     "pgn": "games/latest.pgn"
   },
   "latest_na3": {
