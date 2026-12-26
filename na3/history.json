@@ -1,5 +1,21 @@
 [
   {
+    "end_time": "2026-12-25T22:13:14Z",
+    "date": "2026.12.25",
+    "white": "chessicek",
+    "white_rating": 1522,
+    "black": "gndivanov",
+    "black_rating": 1542,
+    "result": "1-0",
+    "user_colour": "White",
+    "user_result": "Win",
+    "time_class": "bullet",
+    "time_control": "120+1",
+    "rated": true,
+    "opening": "Sicilian Defense Kronberger Variation",
+    "url": "https://www.chess.com/game/live/190808549190"
+  },
+  {
     "end_time": "2026-12-24T17:57:40Z",
     "date": "2026.12.24",
     "white": "chessicek",
@@ -1582,21 +1598,5 @@
     "rated": true,
     "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
     "url": "https://www.chess.com/game/live/171487723422"
-  },
-  {
-    "end_time": "2026-07-12T06:37:40Z",
-    "date": "2026.07.12",
-    "white": "chessicek",
-    "white_rating": 1628,
-    "black": "Eclipsed_Draw",
-    "black_rating": 1662,
-    "result": "0-1",
-    "user_colour": "White",
-    "user_result": "Loss",
-    "time_class": "blitz",
-    "time_control": "180+2",
-    "rated": true,
-    "opening": "Sicilian Defense Kronberger Variation 2...Nc6 3.Bb5",
-    "url": "https://www.chess.com/game/live/171456720054"
   }
 ]
